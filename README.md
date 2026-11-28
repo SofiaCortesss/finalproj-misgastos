@@ -1,6 +1,6 @@
 # Mis Gastos
 
-Aplicación móvil para llevar el control de gastos personales, hecha con **Flutter** y **Firebase**. Proyecto final de [materia].
+Aplicación móvil para llevar el control de gastos personales, hecha con **Flutter** y **Firebase**. Proyecto final de Programacion de dispositivos moviles.
 
 **Autora:** Sofía Cortés  
 **Maestro:** Alejandro Soto
