@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "766892409241",
+    "project_id": "finalproj-889b2",
+    "storage_bucket": "finalproj-889b2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:766892409241:android:a6a2c98025f0b5fa9ad308",
+        "android_client_info": {
+          "package_name": "cortes.sofia.finalproj"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZNIYldNANpcKUBCJFR5ZVUbDfBMNyRgI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
