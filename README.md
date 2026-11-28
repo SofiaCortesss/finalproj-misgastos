@@ -32,8 +32,7 @@ Aplicación móvil para llevar el control de gastos personales, hecha con **Flut
 
 1. Descargar el proyecto:
    ```
-   git clone [URL del repositorio]
-   cd finalproj
+   git clone (https://github.com/SofiaCortesss/finalproj-misgastos)
    ```
 2. Instalar las dependencias:
    ```
